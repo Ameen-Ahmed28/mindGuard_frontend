@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Brain/Mental Health Icon -->
+  <circle cx="50" cy="50" r="45" fill="url(#grad)" />
+  <path d="M50 20 C35 20 25 35 25 50 C25 65 35 75 50 75 C65 75 75 65 75 50 C75 35 65 20 50 20 Z" 
+        fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M35 40 Q50 30 65 40" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M35 50 Q50 40 65 50" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M35 60 Q50 50 65 60" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="50" cy="50" r="5" fill="white"/>
+</svg>
